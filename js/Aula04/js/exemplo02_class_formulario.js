@@ -65,7 +65,6 @@
   3. reduce() percorre os produtos visíveis e acumula preço com desconto ×
      quantidade, começando em zero. O total é formatado e exibido na página.
 */
-*/
 
 // -----------------------------------------------------------------------------
 // 1. Modelo de dados
